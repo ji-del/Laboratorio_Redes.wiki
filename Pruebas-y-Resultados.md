@@ -4,3 +4,4 @@
 ping 208.67.220.220 (Netflix Server) → Éxito
 # Problemas encontrados y soluciones aplicadas.
 # Reflexión sobre el proyecto.
+ La red fue diseñada correctamente, permitiendo la conectividad entre los dispositivos de la familia y Netflix...
